@@ -6,6 +6,9 @@ So I think Dragonfly Navigator is cool.
 Cooler if I could figure out how to mess with the code. I am hoping you might
 help me a bit, in return I would contribute to the code base.
 
+... 
+If so start with [[Building the App]]
+
 My status now.  I have installed the code and it seems to work just fine, I am
 trying to make it my primary browser.  I also downloaded the zip version and
 after extracting it have tried to run it but sadly:
